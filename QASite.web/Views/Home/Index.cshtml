@@ -1,0 +1,27 @@
+﻿@using QASite.Data
+@model List<Question>
+
+<h1 class="mb-4">All Questions</h1>
+
+<a class="btn btn-primary mb-3" href="/Home/Ask">Ask a Question</a>
+
+@foreach (var q in Model)
+{
+    <div class="card mb-3 shadow-sm">
+        <div class="card-body">
+            <h4 class="card-title">
+                <a href="/Home/ViewQuestion?id=@q.Id">@q.Title</a>
+            </h4>
+            <p class="text-muted">
+                Asked by: @q.Person.FirstName @q.Person.LastName
+                | @q.DatePosted.ToString("MMM dd, yyyy")
+                | Tags:
+                @foreach (var qt in q.QuestionsTags)
+                {
+                    <span class="badge bg-secondary me-1">@qt.Tag.Name</span>
+                }
+                <span>@q.Answers.Count() answer(s)</span>
+            </p>
+        </div>
+    </div>
+}

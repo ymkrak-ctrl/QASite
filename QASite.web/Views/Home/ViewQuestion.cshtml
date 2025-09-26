@@ -1,0 +1,49 @@
+﻿@model QASite.Data.Question
+
+<h1>@Model.Title</h1>
+<p>@Model.Text</p>
+<p class="text-muted">
+    Asked by: @Model.Person.FirstName @Model.Person.LastName |
+    @Model.DatePosted.ToString("MMM dd, yyyy")
+</p>
+
+<p>
+    Tags:
+    @foreach (var qt in Model.QuestionsTags)
+    {
+        <span class="badge bg-secondary me-1">@qt.Tag.Name</span>
+    }
+</p>
+
+<hr />
+<h4>Answers</h4>
+
+    @foreach (var a in Model.Answers.OrderBy(a => a.Date))
+    {
+        <div class="card mb-2">
+            <div class="card-body">
+                <p>@a.Text</p>
+                <p class="text-muted">
+                    Answered by: @a.Person.FirstName @a.Person.LastName |
+                    @a.Date.ToString("MMM dd, yyyy HH:mm")
+                </p>
+            </div>
+        </div>
+    }
+
+<hr />
+@if (User.Identity.IsAuthenticated)
+{
+    <h4>Add Your Answer</h4>
+    <form method="post" action="/Home/AddAnswer">
+        <input type="hidden" name="questionId" value="@Model.Id" />
+        <div class="mb-3">
+            <textarea class="form-control" name="text" rows="4" required></textarea>
+        </div>
+        <button class="btn btn-primary">Submit Answer</button>
+    </form>
+}
+else
+{
+    <p><a href="/Account/Login">Log in</a> to post an answer.</p>
+}

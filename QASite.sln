@@ -1,0 +1,31 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.36414.22 d17.14
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "QASite.Web", "QASite.web\QASite.Web.csproj", "{A356B480-B84F-485D-A52B-4CF0802B683F}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "QASite.Data", "QASite.data\QASite.Data.csproj", "{4922C8B0-B4D7-40E7-954F-2278229DC130}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{A356B480-B84F-485D-A52B-4CF0802B683F}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{A356B480-B84F-485D-A52B-4CF0802B683F}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{A356B480-B84F-485D-A52B-4CF0802B683F}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{A356B480-B84F-485D-A52B-4CF0802B683F}.Release|Any CPU.Build.0 = Release|Any CPU
+		{4922C8B0-B4D7-40E7-954F-2278229DC130}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{4922C8B0-B4D7-40E7-954F-2278229DC130}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{4922C8B0-B4D7-40E7-954F-2278229DC130}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{4922C8B0-B4D7-40E7-954F-2278229DC130}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {7EF7FEA0-1A11-4CCD-B7B6-AF696A696B95}
+	EndGlobalSection
+EndGlobal
